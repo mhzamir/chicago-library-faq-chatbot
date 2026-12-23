@@ -2,6 +2,8 @@
 
 An AI chatbot that answers common library questions for Chicago-area public and academic libraries, using information from their official websites.
 
+**Live app:** https://chicago-library-faq-chatbot.streamlit.app/
+
 Ask questions like:
 
 - "How do I renew my Chicago Public Library books?"
