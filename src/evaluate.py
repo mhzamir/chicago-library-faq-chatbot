@@ -10,6 +10,12 @@ TEST_CASES = [
     ("Can I book a study room at UIC?", "University of Illinois Chicago Library"),
     ("Can visitors use UChicago Library?", "University of Chicago Library"),
     ("How do I contact Dominican library?", "Dominican University Rebecca Crown Library"),
+    ("Can I reserve a study room at DePaul?", "DePaul University Library"),
+    ("How does interlibrary loan work at Northwestern?", "Northwestern University Libraries"),
+    ("What are Loyola library hours?", "Loyola University Chicago Libraries"),
+    ("How do I print at Columbia College library?", "Columbia College Chicago Library"),
+    ("Can the public use City Colleges libraries?", "City Colleges of Chicago Libraries"),
+    ("How do I renew Concordia library items?", "Concordia University Chicago Library"),
 ]
 
 

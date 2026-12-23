@@ -19,6 +19,8 @@ Libraries answer the same directional and policy questions thousands of times: r
 
 ## Libraries included
 
+The live app currently answers **57 FAQ questions across all 16 libraries** below, each with an official source link.
+
 Public:
 - Chicago Public Library
 
@@ -57,7 +59,7 @@ git clone <your-repo-url>
 cd chicago-library-faq-chatbot
 pip install -r requirements.txt
 
-# Option A: use the included sample FAQ data immediately
+# Option A: use the included FAQ data immediately
 streamlit run app.py
 
 # Option B: collect fresh data from library websites first
@@ -77,7 +79,7 @@ chicago-library-faq-chatbot/
 ├── requirements.txt
 ├── data/
 │   ├── sources.json        # libraries + official FAQ/help URLs
-│   └── faqs_sample.json    # starter FAQ entries with source links
+│   └── faqs.json    # FAQ entries for all 16 libraries with source links
 ├── src/
 │   ├── collect.py          # polite web collector (robots.txt aware)
 │   ├── chatbot.py          # TF-IDF retrieval chatbot + CLI

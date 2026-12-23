@@ -14,8 +14,37 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_DATA = ROOT / "data" / "faqs_sample.json"
+DEFAULT_DATA = ROOT / "data" / "faqs.json"
 COLLECTED_DATA = ROOT / "data" / "pages.json"
+
+# Short names people actually type, mapped to the full library name.
+ALIASES = {
+    "cpl": "Chicago Public Library",
+    "uic": "University of Illinois Chicago Library",
+    "uchicago": "University of Chicago Library",
+    "u of c": "University of Chicago Library",
+    "northwestern": "Northwestern University Libraries",
+    "depaul": "DePaul University Library",
+    "loyola": "Loyola University Chicago Libraries",
+    "dominican": "Dominican University Rebecca Crown Library",
+    "chicago state": "Chicago State University Library",
+    "csu": "Chicago State University Library",
+    "neiu": "Northeastern Illinois University Library",
+    "northeastern": "Northeastern Illinois University Library",
+    "iit": "Illinois Institute of Technology Galvin Library",
+    "galvin": "Illinois Institute of Technology Galvin Library",
+    "illinois tech": "Illinois Institute of Technology Galvin Library",
+    "roosevelt": "Roosevelt University Library",
+    "columbia college": "Columbia College Chicago Library",
+    "city colleges": "City Colleges of Chicago Libraries",
+    "ccc": "City Colleges of Chicago Libraries",
+    "north park": "North Park University Brandel Library",
+    "brandel": "North Park University Brandel Library",
+    "saint xavier": "Saint Xavier University Library",
+    "st xavier": "Saint Xavier University Library",
+    "sxu": "Saint Xavier University Library",
+    "concordia": "Concordia University Chicago Library",
+}
 
 
 def load_entries(path: Path | None = None) -> list[dict]:
@@ -41,7 +70,20 @@ class LibraryFAQChatbot:
     def ask(self, question: str, library: str | None = None, top_k: int = 3) -> list[dict]:
         """Return the top matching FAQ entries with confidence scores."""
         query_vec = self.vectorizer.transform([question])
-        scores = cosine_similarity(query_vec, self.matrix)[0]
+        scores = cosine_similarity(query_vec, self.matrix)[0].astype(float)
+        # If the question names a library (or its short name), boost that
+        # library's entries so "study room at UIC" does not match another
+        # library's study-room FAQ.
+        lowered = f" {question.lower()} "
+        named = {
+            full_name
+            for alias, full_name in ALIASES.items()
+            if f" {alias} " in lowered or f" {alias}?" in lowered
+        }
+        if named and not library:
+            for i, entry in enumerate(self.entries):
+                if entry.get("library") in named:
+                    scores[i] += 0.35
         ranked = sorted(range(len(self.entries)), key=lambda i: scores[i], reverse=True)
 
         results = []

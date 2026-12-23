@@ -1,0 +1,458 @@
+[
+  {
+    "answer": "Chicago residents with a CPL card in good standing can borrow OverDrive eBooks, audiobooks, and magazines; up to 10 OverDrive titles at a time, loans up to 3 weeks, returned automatically with no late fees. Reciprocal borrowers cannot use OverDrive.",
+    "library": "Chicago Public Library",
+    "question": "How do eBooks and audiobooks work at CPL?",
+    "source_url": "https://www.chipublib.org/faq/ebooks/",
+    "topic": "ebooks",
+    "type": "public"
+  },
+  {
+    "answer": "Materials renew automatically up to 15 times if no one else has placed a hold. You can also renew yourself by logging in to your account under My Borrowing, calling the automated line 312-450-3443, or contacting any CPL location.",
+    "library": "Chicago Public Library",
+    "question": "How do I renew my materials?",
+    "source_url": "https://www.chipublib.org/faqs/how-do-i-renew-my-materials/",
+    "topic": "renewals",
+    "type": "public"
+  },
+  {
+    "answer": "Renewal can be blocked if another patron has a hold, you reached the renewal limit, or your account is restricted, for example a balance over $5 or items more than 7 days overdue. Contact CPL for account-specific help.",
+    "library": "Chicago Public Library",
+    "question": "Why can't I renew a title?",
+    "source_url": "https://www.chipublib.org/faqs/why-cant-i-renew-my-title/",
+    "topic": "renewals",
+    "type": "public"
+  },
+  {
+    "answer": "Hours vary by term and service desk, so check the library hours calendar before visiting.",
+    "library": "Chicago State University Library",
+    "question": "Where can I check Chicago State library hours?",
+    "source_url": "https://library.csu.edu/gwenbrookslibraryhours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Current CSU students, faculty, and staff can use interlibrary loan. Contact iloan@csu.edu or 773-995-2244 with questions.",
+    "library": "Chicago State University Library",
+    "question": "How can I get a book or article Chicago State library does not have?",
+    "source_url": "https://library.csu.edu/services/interlibraryloan",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Use the Ask A Librarian or Meet with a Librarian links on the library homepage, email ask@csu.libanswers.com, or call (773) 995-2235.",
+    "library": "Chicago State University Library",
+    "question": "How can I get research help at Chicago State University Library?",
+    "source_url": "https://Library.Csu.edu/",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Study rooms are reserved for Chicago State University students only. Guests may use collections in the building and ask for help at the second-floor Reference Desk.",
+    "library": "Chicago State University Library",
+    "question": "Who can use Chicago State library study rooms?",
+    "source_url": "https://library.csu.edu/informationfor/visitorsandalumni/visitors",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Print materials start at 28 days, up to 112 days; non-print 14 days, up to 28. Items renew automatically if no one else requested them.",
+    "library": "City Colleges of Chicago Libraries",
+    "question": "How long can I borrow City Colleges library materials, and do they renew?",
+    "source_url": "https://researchguides.ccc.edu/policies/circ",
+    "topic": "borrowing and renewals",
+    "type": "academic"
+  },
+  {
+    "answer": "The CCC LibCal page lists today's hours by location, including Harold Washington, Truman, Kennedy-King, Malcolm X, Olive-Harvey, Daley, and Wright.",
+    "library": "City Colleges of Chicago Libraries",
+    "question": "Where can I check hours for each City Colleges library?",
+    "source_url": "https://ccc.libcal.com/",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Use the CCC Libraries booking page to reserve a study room or book a research appointment with a librarian.",
+    "library": "City Colleges of Chicago Libraries",
+    "question": "How do I book a study room or research appointment at a CCC library?",
+    "source_url": "https://ccc.libcal.com/",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes, CCC libraries are open to the public for in-library use. Checking out generally requires a current CCC ID; I-Share patrons may also check out physical items.",
+    "library": "City Colleges of Chicago Libraries",
+    "question": "Can the public use City Colleges of Chicago libraries?",
+    "source_url": "https://researchguides.ccc.edu/policies/circ",
+    "topic": "visitor access",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours change by term and break period, so check the library hours page before visiting.",
+    "library": "Columbia College Chicago Library",
+    "question": "What are Columbia College Chicago Library hours?",
+    "source_url": "https://library.colum.edu/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Print from a library computer or personal device via web print, then release at a kiosk. Black-and-white starts at $0.10/sheet, color $0.36/sheet; scanning is free.",
+    "library": "Columbia College Chicago Library",
+    "question": "How can I print in Columbia College Chicago Library?",
+    "source_url": "https://library.colum.edu/services/printing-in-the-library",
+    "topic": "printing",
+    "type": "academic"
+  },
+  {
+    "answer": "Visit 624 South Michigan Avenue, use chat on the library website, or call 312-369-7900.",
+    "library": "Columbia College Chicago Library",
+    "question": "How can I get research help at Columbia College Chicago Library?",
+    "source_url": "https://library.colum.edu/",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "All library study rooms are on the 3rd floor. For reserving spaces in the EMS Web Client, call 312-369-7152.",
+    "library": "Columbia College Chicago Library",
+    "question": "Where are Columbia College study rooms and how do I reserve one?",
+    "source_url": "https://library.colum.edu/services/spaces/study-rooms",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours change by term, break, and holiday, so check the Klinck Memorial Library page before visiting.",
+    "library": "Concordia University Chicago Library",
+    "question": "What are Concordia University Chicago Library hours?",
+    "source_url": "https://www.cuchicago.edu/academics/academic-resources/library/",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Renew I-Share items by logging in to your catalog account. For non-I-Share items, contact the library by email or phone.",
+    "library": "Concordia University Chicago Library",
+    "question": "How do I renew Concordia library items?",
+    "source_url": "https://www.cuchicago.edu/academics/academic-resources/library/student-resources/",
+    "topic": "renewals",
+    "type": "academic"
+  },
+  {
+    "answer": "Book an online appointment under Library Help, email library@cuchicago.edu, or call 708-209-3186.",
+    "library": "Concordia University Chicago Library",
+    "question": "How do I make an appointment with a Concordia librarian?",
+    "source_url": "https://www.cuchicago.edu/academics/academic-resources/library/student-resources/",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Individual and group study areas, including four group study rooms on the lower level, plus computer stations, Wi-Fi, and printing.",
+    "library": "Concordia University Chicago Library",
+    "question": "What study spaces and printing are at Concordia library?",
+    "source_url": "https://catalog.cuchicago.edu/undergraduate/student-services/library-services/",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by location and term, so check the Library Hours page for today's and upcoming hours before visiting.",
+    "library": "DePaul University Library",
+    "question": "Where can I check DePaul library hours?",
+    "source_url": "https://library.depaul.edu/about/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "DePaul will try to obtain it through I-Share or interlibrary loan. Allow about 3 weekdays for articles and 5-7 weekdays for other materials.",
+    "library": "DePaul University Library",
+    "question": "What if DePaul does not have the book or article I need?",
+    "source_url": "http://library.depaul.edu/services/borrowing/Pages/default.aspx",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Email the Research Help Team for a response within one business day, call the Lincoln Park or Loop research help desk, or make an appointment to meet individually with a librarian.",
+    "library": "DePaul University Library",
+    "question": "How can I ask a DePaul librarian for research help?",
+    "source_url": "http://library.depaul.edu/get-help/ask-a-librarian/Pages/default.aspx",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Current DePaul students, faculty, and staff can book spaces at the John T. Richardson Library and Loop Library, including solo booths, group study rooms, and media studios. One reservation per day; canceled after a 15-minute no-show.",
+    "library": "DePaul University Library",
+    "question": "Can I reserve a study room at DePaul?",
+    "source_url": "https://library.depaul.edu/services/Pages/Room-Reservations.aspx",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours change by term and holiday. Check the current hours page before visiting.",
+    "library": "Dominican University Rebecca Crown Library",
+    "question": "What are Rebecca Crown Library hours?",
+    "source_url": "https://dom.libcal.com/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Contact options include 24/7 chat from the library website, phone 708-524-6875, Text-a-Librarian 708-315-6403, email reference@dom.edu, and research appointments.",
+    "library": "Dominican University Rebecca Crown Library",
+    "question": "How do I contact Dominican University's Rebecca Crown Library?",
+    "source_url": "https://research.dom.edu/studenttutorial",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Check out items at the Circulation Desk with your IIT HawkID. Renew online through your library account or contact the Circulation Desk.",
+    "library": "Illinois Institute of Technology Galvin Library",
+    "question": "How do I borrow and renew items at Galvin Library?",
+    "source_url": "https://guides.library.iit.edu/checkingthingsout",
+    "topic": "borrowing and renewals",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by term, breaks, and finals, so check the official opening-hours calendar before visiting.",
+    "library": "Illinois Institute of Technology Galvin Library",
+    "question": "Where can I check Galvin Library hours?",
+    "source_url": "https://iit.libcal.com/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Visit the Research Help Desk on the upper level, or get help by email library@illinoistech.edu, phone (312) 567-7552, chat, or a scheduled appointment.",
+    "library": "Illinois Institute of Technology Galvin Library",
+    "question": "How can I get research help at Galvin Library?",
+    "source_url": "https://guides.library.iit.edu/c.php?g=1483721&p=11062872",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes. Group study rooms and interview booths can be reserved for up to two hours at a time.",
+    "library": "Illinois Institute of Technology Galvin Library",
+    "question": "Can I reserve a group study room at IIT?",
+    "source_url": "https://guides.library.iit.edu/c.php?g=1483721&p=11062872",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Loan periods depend on status: undergraduates and staff generally 6 weeks, graduate students until end of semester, faculty 1 year. Most items can be renewed online unless another user requested them.",
+    "library": "Loyola University Chicago Libraries",
+    "question": "How long can I borrow books at Loyola and can I renew them?",
+    "source_url": "https://libraries.luc.edu/borrowing",
+    "topic": "borrowing and renewals",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by location and term, so check the Library Hours page for Cudahy Library, the Information Commons, Lewis Library, and other locations.",
+    "library": "Loyola University Chicago Libraries",
+    "question": "Where can I check Loyola library hours?",
+    "source_url": "https://libraries.luc.edu/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Ask a librarian by chat, email, or phone during library hours, or schedule a one-on-one research consultation with a subject specialist.",
+    "library": "Loyola University Chicago Libraries",
+    "question": "How can I get research help at Loyola?",
+    "source_url": "https://libraries.luc.edu/services",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Current Loyola students, faculty, and staff can reserve group study rooms at the Information Commons, Cudahy Library, and Lewis Library, typically up to 24 hours ahead for 1-4 hours.",
+    "library": "Loyola University Chicago Libraries",
+    "question": "Can I reserve a study room at Loyola?",
+    "source_url": "https://libraries.luc.edu/reservations",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Students may borrow books for 28 days and renew up to three times through the library account.",
+    "library": "North Park University Brandel Library",
+    "question": "How long can North Park students borrow books, and can they renew?",
+    "source_url": "https://www.northpark.edu/academics/brandel-library/library-policies/",
+    "topic": "borrowing and renewals",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by term and holiday, so check the LibCal hours page for the current week.",
+    "library": "North Park University Brandel Library",
+    "question": "What are Brandel Library hours?",
+    "source_url": "https://northpark.libcal.com/",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "The reference team offers in-person and virtual appointments. Questions can also go to library@northpark.edu.",
+    "library": "North Park University Brandel Library",
+    "question": "How do I get research help at North Park Brandel Library?",
+    "source_url": "https://www.northpark.edu/academics/brandel-library/research-support/",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Third-floor study rooms are first-come, first-served. Second-floor rooms can be reserved online or at the circulation desk.",
+    "library": "North Park University Brandel Library",
+    "question": "How can I use a study room at Brandel Library?",
+    "source_url": "https://www.northpark.edu/academics/brandel-library/",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours change between semesters and for holidays, so check the official hours page before visiting.",
+    "library": "Northeastern Illinois University Library",
+    "question": "Where can I check NEIU library hours?",
+    "source_url": "https://www.neiu.edu/libraries/neiu-libraries-locations-hours/library-hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Use free interlibrary loan: I-Share borrows from 90+ Illinois academic libraries; WorldShare requests articles or books not in I-Share.",
+    "library": "Northeastern Illinois University Library",
+    "question": "What if NEIU does not have the book or article I need?",
+    "source_url": "https://neiulibraries.libguides.com/bio/research-tips",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Walk up to a desk at any of the three library locations, use chat or text during library hours, or schedule a one-on-one research consultation in person or online.",
+    "library": "Northeastern Illinois University Library",
+    "question": "How can I ask an NEIU librarian for help?",
+    "source_url": "https://www.neiu.edu/libraries/ask-a-librarian",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes. Log in with your NEIU NetID to reserve study rooms; reservable rooms are also at El Centro and CCICS. Some group spaces are first-come, first-served.",
+    "library": "Northeastern Illinois University Library",
+    "question": "Can I reserve a study room at NEIU?",
+    "source_url": "https://www.neiu.edu/libraries/neiu-libraries-locations-hours/neiu-libraries-study-space-and-other-special-areas",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by library and term, so check the Libraries hours page before visiting. A Wildcard is required to enter all Northwestern libraries.",
+    "library": "Northwestern University Libraries",
+    "question": "Where can I check Northwestern library hours?",
+    "source_url": "https://www.library.northwestern.edu/visit/plan-your-visit/hours.html",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Northwestern faculty, students, and staff with a valid NetID can request items not owned by Northwestern for free. Standard turnaround is 7-10 days.",
+    "library": "Northwestern University Libraries",
+    "question": "How does interlibrary loan work at Northwestern?",
+    "source_url": "https://www.library.northwestern.edu/find-borrow-request/request/interlibrary-loan.html",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Contact the Libraries by email at library@northwestern.edu, by phone or text, through weekday live chat, or in person at the Ask Us desk in the Information Commons. For deeper help, request a one-on-one research consultation or contact a subject liaison librarian.",
+    "library": "Northwestern University Libraries",
+    "question": "How can I get research help from a librarian at Northwestern?",
+    "source_url": "http://www.library.northwestern.edu/research/ask-us/index.html",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes, study rooms in Main and Mudd can be reserved with a northwestern.edu email address, up to 3 hours at a time and up to 3 weeks in advance.",
+    "library": "Northwestern University Libraries",
+    "question": "Can I reserve a study room at Northwestern?",
+    "source_url": "https://libguides.northwestern.edu/start-research/space",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Hours vary by location and term, so check the library hours page for Murray-Green, Performing Arts, and Schaumburg hours.",
+    "library": "Roosevelt University Library",
+    "question": "What are Roosevelt University Library hours?",
+    "source_url": "https://libguides.roosevelt.edu/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Check the I-Share catalog first. If not available, request through your WorldCat Interlibrary Loan account with your NetID.",
+    "library": "Roosevelt University Library",
+    "question": "How do I request a book or article Roosevelt does not have?",
+    "source_url": "https://libguides.roosevelt.edu/illiad",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Murray-Green Library is on the Auditorium Building 10th floor and Performing Arts Library on the 11th floor at 430 S. Michigan Avenue; Schaumburg library is Room 140 at 1400 N. Roosevelt Blvd.",
+    "library": "Roosevelt University Library",
+    "question": "Where are the Roosevelt University libraries located?",
+    "source_url": "https://www.roosevelt.edu/library/locations",
+    "topic": "locations",
+    "type": "academic"
+  },
+  {
+    "answer": "Email refdt@roosevelt.edu or stop by the library to talk with a librarian about research or resources.",
+    "library": "Roosevelt University Library",
+    "question": "How can I get research help from a Roosevelt librarian?",
+    "source_url": "https://libguides.roosevelt.edu/library-quick-start-guide",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Check the library hours page for current opening times, as hours change by term and holiday.",
+    "library": "Saint Xavier University Library",
+    "question": "What are Saint Xavier University Library hours?",
+    "source_url": "https://lib.sxu.edu/hours",
+    "topic": "hours",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes. Through interlibrary loan, students can borrow from 90+ academic libraries in Illinois.",
+    "library": "Saint Xavier University Library",
+    "question": "Can I borrow items from other libraries through Saint Xavier?",
+    "source_url": "https://www.sxu.edu/catalog/current/graduate/sxu/library.html",
+    "topic": "interlibrary loan",
+    "type": "academic"
+  },
+  {
+    "answer": "Email ask@sxu.libanswers.com or call (773) 298-3352.",
+    "library": "Saint Xavier University Library",
+    "question": "How do I ask a Saint Xavier librarian for help?",
+    "source_url": "https://lib.sxu.edu/home",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes, quiet and group study rooms, desktop computers, printers, and scanners are available.",
+    "library": "Saint Xavier University Library",
+    "question": "Does Saint Xavier library have study rooms and printing?",
+    "source_url": "https://www.sxu.edu/catalog/current/graduate/sxu/library.html",
+    "topic": "study rooms",
+    "type": "academic"
+  },
+  {
+    "answer": "Librarians help via chat, email, text, phone, and appointments. They can help find items, choose databases, evaluate sources, use citation managers, and discover materials at other libraries.",
+    "library": "University of Chicago Library",
+    "question": "How do I get research help at UChicago Library?",
+    "source_url": "https://guides.lib.uchicago.edu/orientation/help",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Visitors are welcome to use library spaces and consult collections during open hours; most collections are in open stacks. Check library hours before visiting and contact Ask a Librarian in advance for research help. Special Collections requires an appointment.",
+    "library": "University of Chicago Library",
+    "question": "Can visitors use the University of Chicago Library?",
+    "source_url": "https://guides.lib.uchicago.edu/visitors",
+    "topic": "visitors",
+    "type": "academic"
+  },
+  {
+    "answer": "Use the blue Chat with a Librarian button on the library website for quick questions, submit the Ask a Librarian email form, or schedule a one-on-one research consultation with a subject librarian. Appointment requests should be made at least 24 hours ahead.",
+    "library": "University of Illinois Chicago Library",
+    "question": "How can I ask a UIC librarian for help?",
+    "source_url": "https://library.uic.edu/about/contact/",
+    "topic": "research help",
+    "type": "academic"
+  },
+  {
+    "answer": "Yes. Study rooms can be reserved online for Chicago locations including Richard J. Daley Library, up to a maximum of 4 hours per day.",
+    "library": "University of Illinois Chicago Library",
+    "question": "Can I reserve a study room at UIC Library?",
+    "source_url": "https://libcal.uic.edu/",
+    "topic": "study rooms",
+    "type": "academic"
+  }
+]
